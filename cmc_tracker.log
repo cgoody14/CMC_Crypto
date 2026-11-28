@@ -6178,3 +6178,9 @@
 2026-11-28 12:36:33,034 [INFO] Detection pass: 0 new coin(s) inserted
 2026-11-28 12:36:33,162 [INFO] Tracking pass: 1 snapshot(s) recorded for 1 active coin(s)
 2026-11-28 12:36:33,162 [INFO] === Run finished ===
+2026-11-28 20:34:00,535 [INFO] === Run started 2026-11-28T20:34:00.535078+00:00 ===
+2026-11-28 20:34:00,874 [INFO] Fetched 200 listings sorted by date_added
+2026-11-28 20:34:00,876 [INFO] NEW LISTING: Bitcast (bitcastexchange.com) (BTS) - $0.00043823622, mcap $n/a, platform Polygon, contract 0x8e4d909E4ad9d9DFB9c101Eb0923F1F739B89f12, added 2026-11-28T11:45:04.000Z (8.8h ago)
+2026-11-28 20:34:00,878 [INFO] Detection pass: 1 new coin(s) inserted
+2026-11-28 20:34:01,068 [INFO] Tracking pass: 2 snapshot(s) recorded for 2 active coin(s)
+2026-11-28 20:34:01,068 [INFO] === Run finished ===
