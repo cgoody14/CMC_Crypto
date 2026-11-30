@@ -6211,3 +6211,13 @@
 2026-11-30 08:08:02,795 [INFO] Detection pass: 2 new coin(s) inserted
 2026-11-30 08:08:02,850 [INFO] Tracking pass: 3 snapshot(s) recorded for 3 active coin(s)
 2026-11-30 08:08:02,850 [INFO] === Run finished ===
+2026-11-30 21:21:26,942 [INFO] === Run started 2026-11-30T21:21:26.942514+00:00 ===
+2026-11-30 21:21:27,020 [INFO] Fetched 200 listings sorted by date_added
+2026-11-30 21:21:27,021 [INFO] NEW LISTING: SDollar (SDLR) - $1.4421742, mcap $n/a, platform Ethereum, contract 0x0B57B7333c43fE900D17A81BDDc67c88c825Afd6, added 2026-11-30T19:00:06.000Z (2.4h ago)
+2026-11-30 21:21:27,021 [INFO] NEW LISTING: GDollar (GDLR) - $1.2312264, mcap $n/a, platform Ethereum, contract 0xA038A26Bf960451b8cE75Ec4c92013C6307f8e4E, added 2026-11-30T18:33:04.000Z (2.8h ago)
+2026-11-30 21:21:27,021 [INFO] NEW LISTING: NinjaCat (realninjacat.com) ($NINJACAT) - $0.00083401734, mcap $n/a, platform Robinhood Chain, contract 0x4A88cf518EA6B7D1184184D6eab78dF7252a74F1, added 2026-11-30T12:06:04.000Z (9.3h ago)
+2026-11-30 21:21:27,022 [INFO] NEW LISTING: Soqucoin (SOQ) - $0.00013796462, mcap $n/a, platform own chain, contract n/a, added 2026-11-30T04:06:04.000Z (17.3h ago)
+2026-11-30 21:21:27,022 [INFO] NEW LISTING: Take-Two Interactive Software, Inc Tokenized bStocks (TTWOB) - $236.67343, mcap $505,405, platform BNB Smart Chain (BEP20), contract 0x253905a715d855c99661edc73261134eded405be, added 2026-11-24T01:47:39.000Z (163.6h ago)
+2026-11-30 21:21:27,023 [INFO] Detection pass: 5 new coin(s) inserted
+2026-11-30 21:21:27,062 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
+2026-11-30 21:21:27,063 [INFO] === Run finished ===
