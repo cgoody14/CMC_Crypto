@@ -6204,3 +6204,10 @@
 2026-11-30 00:05:50,247 [INFO] Detection pass: 0 new coin(s) inserted
 2026-11-30 00:05:50,424 [INFO] Tracking pass: 1 snapshot(s) recorded for 1 active coin(s)
 2026-11-30 00:05:50,424 [INFO] === Run finished ===
+2026-11-30 08:08:02,575 [INFO] === Run started 2026-11-30T08:08:02.575931+00:00 ===
+2026-11-30 08:08:02,788 [INFO] Fetched 200 listings sorted by date_added
+2026-11-30 08:08:02,789 [INFO] NEW LISTING: QCAT (QCAT) - $7.3090362e-07, mcap $n/a, platform BNB Smart Chain (BEP20), contract 0x012bf4defa14c50185280bedcaccc469b17ca05d, added 2026-11-29T23:54:04.000Z (8.2h ago)
+2026-11-30 08:08:02,790 [INFO] NEW LISTING: BitFi (bitfi.one) (BFI) - $0.028, mcap $n/a, platform Ethereum, contract 0x1CC657C9aC2AE8faBF95Ef4F4923aF13e883e19A, added 2026-11-28T09:24:04.000Z (46.7h ago)
+2026-11-30 08:08:02,795 [INFO] Detection pass: 2 new coin(s) inserted
+2026-11-30 08:08:02,850 [INFO] Tracking pass: 3 snapshot(s) recorded for 3 active coin(s)
+2026-11-30 08:08:02,850 [INFO] === Run finished ===
