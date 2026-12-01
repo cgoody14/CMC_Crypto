@@ -6221,3 +6221,14 @@
 2026-11-30 21:21:27,023 [INFO] Detection pass: 5 new coin(s) inserted
 2026-11-30 21:21:27,062 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
 2026-11-30 21:21:27,063 [INFO] === Run finished ===
+2026-12-01 10:02:13,150 [INFO] === Run started 2026-12-01T10:02:13.150906+00:00 ===
+2026-12-01 10:02:13,475 [INFO] Fetched 200 listings sorted by date_added
+2026-12-01 10:02:13,476 [INFO] NEW LISTING: QUANTUM (qtmdefi.io) (QTM) - $1.2713852, mcap $n/a, platform BNB Smart Chain (BEP20), contract 0x1044f6a2299cdb1e48b2bbf259e577bb27eb5f11, added 2026-12-01T04:48:08.000Z (5.2h ago)
+2026-12-01 10:02:13,476 [INFO] NEW LISTING: Li Auto Inc (Derivatives) (LI) - $12.023355, mcap $n/a, platform own chain, contract n/a, added 2026-12-01T04:29:45.000Z (5.5h ago)
+2026-12-01 10:02:13,476 [INFO] NEW LISTING: Bilibili Inc (Derivatives) (BILI) - $11.626733, mcap $n/a, platform own chain, contract n/a, added 2026-12-01T04:29:45.000Z (5.5h ago)
+2026-12-01 10:02:13,476 [INFO] NEW LISTING: Z.AI Tokenized bStocks (ZHIPUB) - $46.175589, mcap $411,748, platform BNB Smart Chain (BEP20), contract 0xf4cb91b103f688bac64a97c9eb78253ac20b93a9, added 2026-11-30T10:09:10.000Z (23.9h ago)
+2026-12-01 10:02:13,476 [INFO] NEW LISTING: Tencent Holdings Tokenized bStocks (TENCENTB) - $44.312401, mcap $935,080, platform BNB Smart Chain (BEP20), contract 0x05296f8ede17a56ff900213b5a973f280f94a599, added 2026-11-30T10:07:16.000Z (23.9h ago)
+2026-12-01 10:02:13,476 [INFO] NEW LISTING: Minimax Group Tokenized bStocks (MINIMAXB) - $14.221672, mcap $458,265, platform BNB Smart Chain (BEP20), contract 0xe5f1ac04227347fb57542e627c117c1e61b787ea, added 2026-11-30T10:03:48.000Z (24.0h ago)
+2026-12-01 10:02:13,480 [INFO] Detection pass: 6 new coin(s) inserted
+2026-12-01 10:02:13,577 [INFO] Tracking pass: 11 snapshot(s) recorded for 11 active coin(s)
+2026-12-01 10:02:13,578 [INFO] === Run finished ===
