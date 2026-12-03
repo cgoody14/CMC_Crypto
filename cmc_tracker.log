@@ -6240,3 +6240,9 @@
 2026-12-02 07:56:28,833 [INFO] Detection pass: 3 new coin(s) inserted
 2026-12-02 07:56:28,948 [INFO] Tracking pass: 10 snapshot(s) recorded for 10 active coin(s)
 2026-12-02 07:56:28,948 [INFO] === Run finished ===
+2026-12-03 09:45:51,323 [INFO] === Run started 2026-12-03T09:45:51.323543+00:00 ===
+2026-12-03 09:45:51,474 [INFO] Fetched 200 listings sorted by date_added
+2026-12-03 09:45:51,475 [INFO] NEW LISTING: DATCORE (DAT) - $2.5250594e-05, mcap $n/a, platform Base, contract 0x6c83dd253F2F882B9884Fd1ac3A7754ED6405de5, added 2026-12-01T11:47:05.000Z (46.0h ago)
+2026-12-03 09:45:51,478 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-03 09:45:51,599 [INFO] Tracking pass: 2 snapshot(s) recorded for 2 active coin(s)
+2026-12-03 09:45:51,599 [INFO] === Run finished ===
