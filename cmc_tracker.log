@@ -6246,3 +6246,10 @@
 2026-12-03 09:45:51,478 [INFO] Detection pass: 1 new coin(s) inserted
 2026-12-03 09:45:51,599 [INFO] Tracking pass: 2 snapshot(s) recorded for 2 active coin(s)
 2026-12-03 09:45:51,599 [INFO] === Run finished ===
+2026-12-04 07:02:30,866 [INFO] === Run started 2026-12-04T07:02:30.866816+00:00 ===
+2026-12-04 07:02:31,193 [INFO] Fetched 200 listings sorted by date_added
+2026-12-04 07:02:31,193 [INFO] NEW LISTING: Moki (MOKI) - $0.057561503, mcap $n/a, platform BNB Smart Chain (BEP20), contract 0xAB48cFa14DAf42F08C4f3A891794c9C130Ed1626, added 2026-12-03T18:12:05.000Z (12.8h ago)
+2026-12-04 07:02:31,194 [INFO] NEW LISTING: tagSpace (TAGAI) - $7.0655686e-06, mcap $n/a, platform Base, contract 0xa3C285b49Fdc0a5498fdDb629F975cb40AecAbD4, added 2026-11-30T07:27:04.000Z (95.6h ago)
+2026-12-04 07:02:31,195 [INFO] Detection pass: 2 new coin(s) inserted
+2026-12-04 07:02:31,721 [INFO] Tracking pass: 1 snapshot(s) recorded for 1 active coin(s)
+2026-12-04 07:02:31,721 [INFO] === Run finished ===
