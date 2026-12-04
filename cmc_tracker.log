@@ -6253,3 +6253,11 @@
 2026-12-04 07:02:31,195 [INFO] Detection pass: 2 new coin(s) inserted
 2026-12-04 07:02:31,721 [INFO] Tracking pass: 1 snapshot(s) recorded for 1 active coin(s)
 2026-12-04 07:02:31,721 [INFO] === Run finished ===
+2026-12-04 15:54:22,527 [INFO] === Run started 2026-12-04T15:54:22.527014+00:00 ===
+2026-12-04 15:54:22,774 [INFO] Fetched 200 listings sorted by date_added
+2026-12-04 15:54:22,775 [INFO] NEW LISTING: ASE Technology Holding Co Ltd (Derivatives) (ASE) - $16.979999, mcap $n/a, platform own chain, contract n/a, added 2026-12-04T13:00:50.000Z (2.9h ago)
+2026-12-04 15:54:22,775 [INFO] NEW LISTING: MediaTek Inc (Derivatives) (MEDIATEK) - $117.9842, mcap $n/a, platform own chain, contract n/a, added 2026-12-04T12:40:51.000Z (3.2h ago)
+2026-12-04 15:54:22,776 [INFO] NEW LISTING: Hon Hai Precision Industry Co Ltd (Derivatives) (FOXCONN) - $6.7966698, mcap $n/a, platform own chain, contract n/a, added 2026-12-04T12:39:59.000Z (3.2h ago)
+2026-12-04 15:54:22,778 [INFO] Detection pass: 3 new coin(s) inserted
+2026-12-04 15:54:22,964 [INFO] Tracking pass: 4 snapshot(s) recorded for 4 active coin(s)
+2026-12-04 15:54:22,964 [INFO] === Run finished ===
