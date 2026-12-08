@@ -6318,3 +6318,13 @@
 2026-12-08 08:27:53,099 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-08 08:27:53,165 [INFO] Tracking pass: 1 snapshot(s) recorded for 1 active coin(s)
 2026-12-08 08:27:53,165 [INFO] === Run finished ===
+2026-12-08 20:43:16,845 [INFO] === Run started 2026-12-08T20:43:16.845744+00:00 ===
+2026-12-08 20:43:17,127 [INFO] Fetched 200 listings sorted by date_added
+2026-12-08 20:43:17,128 [INFO] NEW LISTING: NodalWaves (NODAL) - $0.0022933779, mcap $n/a, platform Polygon, contract 0x1bf6634969eB3877759d31eeFE60B974e57a8b28, added 2026-12-08T12:24:04.000Z (8.3h ago)
+2026-12-08 20:43:17,128 [INFO] NEW LISTING: Leverage Shares 2x Long Anthropic Daily ETF (Derivatives) (ANUU) - $23.933907, mcap $n/a, platform own chain, contract n/a, added 2026-12-08T07:46:45.000Z (12.9h ago)
+2026-12-08 20:43:17,128 [INFO] NEW LISTING: Leverage Shares 2x Short Anthropic Daily ETF (Derivatives) (ANDD) - $7.29191, mcap $n/a, platform own chain, contract n/a, added 2026-12-08T07:40:24.000Z (13.0h ago)
+2026-12-08 20:43:17,128 [INFO] NEW LISTING: GraniteShares 2x Short NVDA Daily ETF (Derivatives) (NVD) - $5.9721789, mcap $n/a, platform own chain, contract n/a, added 2026-12-08T07:40:24.000Z (13.0h ago)
+2026-12-08 20:43:17,128 [INFO] NEW LISTING: Defiance Daily Target 2X Short AMD ETF (Derivatives) (DAMD) - $10.836568, mcap $n/a, platform own chain, contract n/a, added 2026-12-08T07:35:58.000Z (13.1h ago)
+2026-12-08 20:43:17,130 [INFO] Detection pass: 5 new coin(s) inserted
+2026-12-08 20:43:17,287 [INFO] Tracking pass: 6 snapshot(s) recorded for 6 active coin(s)
+2026-12-08 20:43:17,288 [INFO] === Run finished ===
