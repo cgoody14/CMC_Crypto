@@ -6328,3 +6328,11 @@
 2026-12-08 20:43:17,130 [INFO] Detection pass: 5 new coin(s) inserted
 2026-12-08 20:43:17,287 [INFO] Tracking pass: 6 snapshot(s) recorded for 6 active coin(s)
 2026-12-08 20:43:17,288 [INFO] === Run finished ===
+2026-12-09 05:05:09,045 [INFO] === Run started 2026-12-09T05:05:09.045032+00:00 ===
+2026-12-09 05:05:09,313 [INFO] Fetched 200 listings sorted by date_added
+2026-12-09 05:05:09,314 [INFO] NEW LISTING: Atlantis USD (USDA) - $0.99915078, mcap $n/a, platform BNB Smart Chain (BEP20), contract 0x36C51C465f5F8F25DC201F0152357Cca394D2510, added 2026-12-08T15:45:32.000Z (13.3h ago)
+2026-12-09 05:05:09,314 [INFO] NEW LISTING: Xiaomi Tokenized bStocks (XIAOMIB) - $3.1976348, mcap $310,810, platform BNB Smart Chain (BEP20), contract 0x448bcf082e7eb83465947e292aaa572bb7f01985, added 2026-12-07T10:15:49.000Z (42.8h ago)
+2026-12-09 05:05:09,314 [INFO] NEW LISTING: Zhongji Innolight Tokenized bStocks (ZHONGJIB) - $61.174751, mcap $288,133, platform BNB Smart Chain (BEP20), contract 0xe2fdc3f6b690490f98165c55d3c7d824d0e1be86, added 2026-12-07T10:12:41.000Z (42.9h ago)
+2026-12-09 05:05:09,316 [INFO] Detection pass: 3 new coin(s) inserted
+2026-12-09 05:05:09,397 [INFO] Tracking pass: 8 snapshot(s) recorded for 8 active coin(s)
+2026-12-09 05:05:09,397 [INFO] === Run finished ===
