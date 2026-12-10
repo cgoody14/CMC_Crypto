@@ -6344,3 +6344,9 @@
 2026-12-09 18:54:19,983 [INFO] Detection pass: 3 new coin(s) inserted
 2026-12-09 18:54:20,021 [INFO] Tracking pass: 7 snapshot(s) recorded for 7 active coin(s)
 2026-12-09 18:54:20,021 [INFO] === Run finished ===
+2026-12-10 07:59:20,341 [INFO] === Run started 2026-12-10T07:59:20.341019+00:00 ===
+2026-12-10 07:59:20,658 [INFO] Fetched 200 listings sorted by date_added
+2026-12-10 07:59:20,660 [INFO] NEW LISTING: Invesco S&P 500 Momentum ETF (Derivatives) (SPMO) - $126.4735, mcap $n/a, platform own chain, contract n/a, added 2026-12-01T04:29:45.000Z (219.5h ago)
+2026-12-10 07:59:20,666 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-10 07:59:20,888 [INFO] Tracking pass: 3 snapshot(s) recorded for 3 active coin(s)
+2026-12-10 07:59:20,888 [INFO] === Run finished ===
