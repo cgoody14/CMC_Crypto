@@ -6390,3 +6390,9 @@
 2026-12-14 21:37:14,330 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-14 21:37:14,486 [INFO] Tracking pass: 4 snapshot(s) recorded for 4 active coin(s)
 2026-12-14 21:37:14,486 [INFO] === Run finished ===
+2026-12-15 15:42:30,811 [INFO] === Run started 2026-12-15T15:42:30.811117+00:00 ===
+2026-12-15 15:42:31,031 [INFO] Fetched 200 listings sorted by date_added
+2026-12-15 15:42:31,032 [INFO] NEW LISTING: GenLayer (GEN) - $0.025467267, mcap $n/a, platform Ethereum, contract 0x4242424228c275c5b44e24c53f081e9246025a2f, added 2026-11-10T17:21:06.000Z (838.4h ago)
+2026-12-15 15:42:31,034 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-15 15:42:31,145 [INFO] Tracking pass: 2 snapshot(s) recorded for 2 active coin(s)
+2026-12-15 15:42:31,145 [INFO] === Run finished ===
