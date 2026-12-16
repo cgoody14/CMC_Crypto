@@ -6396,3 +6396,11 @@
 2026-12-15 15:42:31,034 [INFO] Detection pass: 1 new coin(s) inserted
 2026-12-15 15:42:31,145 [INFO] Tracking pass: 2 snapshot(s) recorded for 2 active coin(s)
 2026-12-15 15:42:31,145 [INFO] === Run finished ===
+2026-12-16 07:28:59,951 [INFO] === Run started 2026-12-16T07:28:59.951712+00:00 ===
+2026-12-16 07:29:00,286 [INFO] Fetched 200 listings sorted by date_added
+2026-12-16 07:29:00,287 [INFO] NEW LISTING: GigaDevice Tokenized bStocks (GIGADEVB) - $31.642194, mcap $348,064, platform BNB Smart Chain (BEP20), contract 0xcf79221b50fe0d319811eadb8e4987a3223e5cfe, added 2026-12-14T13:45:45.000Z (41.7h ago)
+2026-12-16 07:29:00,287 [INFO] NEW LISTING: BYD  Tokenized bStocks (BYDB) - $7.2074889, mcap $390,033, platform BNB Smart Chain (BEP20), contract 0xed207f059a40c220db06bce64f8a6f2bd288d28f, added 2026-12-14T13:45:45.000Z (41.7h ago)
+2026-12-16 07:29:00,287 [INFO] NEW LISTING: Pop Mart  Tokenized bStocks (POPMARTB) - $17.244257, mcap $493,272, platform BNB Smart Chain (BEP20), contract 0x8a01da0a917d6478fe45779d31f512f304e38129, added 2026-12-14T13:45:45.000Z (41.7h ago)
+2026-12-16 07:29:00,289 [INFO] Detection pass: 3 new coin(s) inserted
+2026-12-16 07:29:00,407 [INFO] Tracking pass: 3 snapshot(s) recorded for 3 active coin(s)
+2026-12-16 07:29:00,407 [INFO] === Run finished ===
