@@ -6414,3 +6414,9 @@
 2026-12-17 00:05:08,435 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-17 00:05:08,436 [INFO] No coins currently inside their 48h tracking window
 2026-12-17 00:05:08,436 [INFO] === Run finished ===
+2026-12-17 05:44:23,988 [INFO] === Run started 2026-12-17T05:44:23.988654+00:00 ===
+2026-12-17 05:44:24,268 [INFO] Fetched 200 listings sorted by date_added
+2026-12-17 05:44:24,269 [INFO] NEW LISTING: Taiwan Semiconductor Manufacturing Co Ltd (Derivatives) (2330) - $63.587509, mcap $n/a, platform own chain, contract n/a, added 2026-12-17T04:13:09.000Z (1.5h ago)
+2026-12-17 05:44:24,272 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-17 05:44:24,335 [INFO] Tracking pass: 1 snapshot(s) recorded for 1 active coin(s)
+2026-12-17 05:44:24,335 [INFO] === Run finished ===
