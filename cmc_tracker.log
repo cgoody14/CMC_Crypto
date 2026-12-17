@@ -6420,3 +6420,14 @@
 2026-12-17 05:44:24,272 [INFO] Detection pass: 1 new coin(s) inserted
 2026-12-17 05:44:24,335 [INFO] Tracking pass: 1 snapshot(s) recorded for 1 active coin(s)
 2026-12-17 05:44:24,335 [INFO] === Run finished ===
+2026-12-17 11:56:18,031 [INFO] === Run started 2026-12-17T11:56:18.031170+00:00 ===
+2026-12-17 11:56:18,272 [INFO] Fetched 200 listings sorted by date_added
+2026-12-17 11:56:18,273 [INFO] NEW LISTING: USDJPY Forex (Derivatives) (USDJPY) - $161.77356, mcap $n/a, platform own chain, contract n/a, added 2026-12-17T05:56:53.000Z (6.0h ago)
+2026-12-17 11:56:18,273 [INFO] NEW LISTING: British pound (Derivatives) (GBPUSD) - $1.2779137, mcap $n/a, platform own chain, contract n/a, added 2026-12-17T05:56:53.000Z (6.0h ago)
+2026-12-17 11:56:18,273 [INFO] NEW LISTING: Euro (Derivatives) (EURUSD) - $1.0706768, mcap $n/a, platform own chain, contract n/a, added 2026-12-17T05:56:53.000Z (6.0h ago)
+2026-12-17 11:56:18,273 [INFO] NEW LISTING: iShares Core S&P 500 ETF (Derivatives) (IVV) - $702.78438, mcap $n/a, platform own chain, contract n/a, added 2026-12-17T04:13:09.000Z (7.7h ago)
+2026-12-17 11:56:18,274 [INFO] NEW LISTING: Adobe Inc. Tokenized Stock (Coinbase) (ADBEc) - $201.59976, mcap $120,960, platform Base, contract 0xB20000000000000000000034533Ed3961f222Cd4, added 2026-11-02T08:29:30.000Z (1083.4h ago)
+2026-12-17 11:56:18,274 [INFO] NEW LISTING: Snowflake Inc. Tokenized Stock (Coinbase) (SNOWc) - $287.13216, mcap $143,566, platform Base, contract 0xB2000000000000000000004AcDC9A922FCfBCc7f, added 2026-11-02T08:29:22.000Z (1083.4h ago)
+2026-12-17 11:56:18,275 [INFO] Detection pass: 6 new coin(s) inserted
+2026-12-17 11:56:18,395 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
+2026-12-17 11:56:18,395 [INFO] === Run finished ===
