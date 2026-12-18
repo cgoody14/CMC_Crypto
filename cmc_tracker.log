@@ -6446,3 +6446,9 @@
 2026-12-18 00:54:46,404 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-18 00:54:46,592 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
 2026-12-18 00:54:46,592 [INFO] === Run finished ===
+2026-12-18 06:04:37,692 [INFO] === Run started 2026-12-18T06:04:37.692374+00:00 ===
+2026-12-18 06:04:38,073 [INFO] Fetched 200 listings sorted by date_added
+2026-12-18 06:04:38,074 [INFO] NEW LISTING: Kuaishou Technology Tokenized Stock (xStock) (KUAIx) - $2.7066139, mcap $61,380,459, platform Ethereum, contract 0xfa8a6a57fc83e416cf45b04b7b92b4f48da9e7b8, added 2026-12-18T04:36:56.000Z (1.5h ago)
+2026-12-18 06:04:38,082 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-18 06:04:38,251 [INFO] Tracking pass: 6 snapshot(s) recorded for 6 active coin(s)
+2026-12-18 06:04:38,251 [INFO] === Run finished ===
