@@ -6464,3 +6464,8 @@
 2026-12-18 17:53:03,895 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-18 17:53:03,996 [INFO] Tracking pass: 8 snapshot(s) recorded for 8 active coin(s)
 2026-12-18 17:53:03,997 [INFO] === Run finished ===
+2026-12-18 21:27:59,348 [INFO] === Run started 2026-12-18T21:27:59.348887+00:00 ===
+2026-12-18 21:27:59,696 [INFO] Fetched 200 listings sorted by date_added
+2026-12-18 21:27:59,697 [INFO] Detection pass: 0 new coin(s) inserted
+2026-12-18 21:27:59,820 [INFO] Tracking pass: 8 snapshot(s) recorded for 8 active coin(s)
+2026-12-18 21:27:59,820 [INFO] === Run finished ===
