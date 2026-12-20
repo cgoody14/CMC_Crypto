@@ -6524,3 +6524,8 @@
 2026-12-20 20:43:39,993 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-20 20:43:39,993 [INFO] No coins currently inside their 48h tracking window
 2026-12-20 20:43:39,993 [INFO] === Run finished ===
+2026-12-20 23:52:08,517 [INFO] === Run started 2026-12-20T23:52:08.517161+00:00 ===
+2026-12-20 23:52:08,755 [INFO] Fetched 200 listings sorted by date_added
+2026-12-20 23:52:08,756 [INFO] Detection pass: 0 new coin(s) inserted
+2026-12-20 23:52:08,757 [INFO] No coins currently inside their 48h tracking window
+2026-12-20 23:52:08,757 [INFO] === Run finished ===
