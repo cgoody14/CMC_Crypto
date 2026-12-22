@@ -6562,3 +6562,9 @@
 2026-12-22 16:22:58,247 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-22 16:22:58,558 [INFO] Tracking pass: 2 snapshot(s) recorded for 2 active coin(s)
 2026-12-22 16:22:58,558 [INFO] === Run finished ===
+2026-12-22 21:36:45,590 [INFO] === Run started 2026-12-22T21:36:45.590372+00:00 ===
+2026-12-22 21:36:45,718 [INFO] Fetched 200 listings sorted by date_added
+2026-12-22 21:36:45,719 [INFO] NEW LISTING: VALLEX (VLX) - $0.022366316, mcap $n/a, platform BNB Smart Chain (BEP20), contract 0xff10C8792b912c7722116e4a6962b95f757f1095, added 2026-12-21T18:09:02.000Z (27.5h ago)
+2026-12-22 21:36:45,764 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-22 21:36:45,905 [INFO] Tracking pass: 3 snapshot(s) recorded for 3 active coin(s)
+2026-12-22 21:36:45,905 [INFO] === Run finished ===
