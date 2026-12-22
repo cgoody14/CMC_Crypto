@@ -6551,3 +6551,9 @@
 2026-12-22 02:06:08,598 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-22 02:06:08,733 [INFO] Tracking pass: 1 snapshot(s) recorded for 1 active coin(s)
 2026-12-22 02:06:08,733 [INFO] === Run finished ===
+2026-12-22 08:48:34,002 [INFO] === Run started 2026-12-22T08:48:34.002819+00:00 ===
+2026-12-22 08:48:34,175 [INFO] Fetched 200 listings sorted by date_added
+2026-12-22 08:48:34,176 [INFO] NEW LISTING: LiquidV (LIQUIDV) - $0.0011137579, mcap $n/a, platform Elysium, contract 0xd12609ddb1cd18280c7c14fb2cb5091cfea37f2d, added 2026-12-22T05:19:37.000Z (3.5h ago)
+2026-12-22 08:48:34,179 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-22 08:48:34,356 [INFO] Tracking pass: 2 snapshot(s) recorded for 2 active coin(s)
+2026-12-22 08:48:34,356 [INFO] === Run finished ===
