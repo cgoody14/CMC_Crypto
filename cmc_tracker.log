@@ -6573,3 +6573,14 @@
 2026-12-23 01:44:29,731 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-23 01:44:29,869 [INFO] Tracking pass: 3 snapshot(s) recorded for 3 active coin(s)
 2026-12-23 01:44:29,870 [INFO] === Run finished ===
+2026-12-23 07:52:53,834 [INFO] === Run started 2026-12-23T07:52:53.834007+00:00 ===
+2026-12-23 07:52:54,071 [INFO] Fetched 200 listings sorted by date_added
+2026-12-23 07:52:54,072 [INFO] NEW LISTING: MercadoLibre Inc tokenized stock (xStock) (MELIx) - $1505.4946, mcap $42,276, platform Ethereum, contract 0xEDb6700ADF61873A59507d0053EE773917DB69dc, added 2026-12-23T04:36:13.000Z (3.3h ago)
+2026-12-23 07:52:54,072 [INFO] NEW LISTING: Occidental Petroleum tokenized stock (xStock) (OXYx) - $52.088535, mcap $47,309, platform Ethereum, contract 0x7758b37789015B5E8036e44F82De5f4871E648bB, added 2026-12-23T04:36:13.000Z (3.3h ago)
+2026-12-23 07:52:54,072 [INFO] NEW LISTING: Tencent Tokenized Stock (xStock) (TCENTx) - $46.161642, mcap $62,654,271, platform Ethereum, contract 0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42, added 2026-12-23T03:58:15.000Z (3.9h ago)
+2026-12-23 07:52:54,072 [INFO] NEW LISTING: Meituan Tokenized bStocks (MEITUANB) - $9.0225009, mcap $487,314, platform BNB Smart Chain (BEP20), contract 0xd6ffd7a4b38abfbdfbadbdaadd1f8737df65a574, added 2026-12-21T13:22:00.000Z (42.5h ago)
+2026-12-23 07:52:54,072 [INFO] NEW LISTING: GraniteShares 2x Long NVDA ETF Tokenized bStocks (NVDLB) - $10.616219, mcap $374,422, platform BNB Smart Chain (BEP20), contract 0x7b0db77de2be91c91c7ee7622ffcd2b6e9bf57b1, added 2026-12-21T13:19:11.000Z (42.6h ago)
+2026-12-23 07:52:54,073 [INFO] NEW LISTING: Kuaishou Technology Tokenized bStocks (KUAISHOUB) - $2.9257942, mcap $449,420, platform BNB Smart Chain (BEP20), contract 0xe15ceacbd804f2e556761f8da71f7ce082b65bb6, added 2026-12-21T13:16:03.000Z (42.6h ago)
+2026-12-23 07:52:54,397 [INFO] Detection pass: 6 new coin(s) inserted
+2026-12-23 07:52:54,457 [INFO] Tracking pass: 8 snapshot(s) recorded for 8 active coin(s)
+2026-12-23 07:52:54,458 [INFO] === Run finished ===
