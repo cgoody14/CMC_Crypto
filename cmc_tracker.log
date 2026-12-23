@@ -6584,3 +6584,11 @@
 2026-12-23 07:52:54,397 [INFO] Detection pass: 6 new coin(s) inserted
 2026-12-23 07:52:54,457 [INFO] Tracking pass: 8 snapshot(s) recorded for 8 active coin(s)
 2026-12-23 07:52:54,458 [INFO] === Run finished ===
+2026-12-23 15:23:43,110 [INFO] === Run started 2026-12-23T15:23:43.110714+00:00 ===
+2026-12-23 15:23:43,307 [INFO] Fetched 200 listings sorted by date_added
+2026-12-23 15:23:43,308 [INFO] NEW LISTING: Advantest Corporation (Derivatives) (ADVANTEST) - $168.63455, mcap $n/a, platform own chain, contract n/a, added 2026-12-23T12:50:32.000Z (2.6h ago)
+2026-12-23 15:23:43,309 [INFO] NEW LISTING: Ibiden Co., Ltd. (Derivatives) (IBIDEN) - $34.632662, mcap $n/a, platform own chain, contract n/a, added 2026-12-23T12:50:32.000Z (2.6h ago)
+2026-12-23 15:23:43,309 [INFO] NEW LISTING: JD.Com Inc HKEX:9618 (Derivatives) (JD) - $13.463473, mcap $n/a, platform own chain, contract n/a, added 2026-11-25T05:46:02.000Z (681.6h ago)
+2026-12-23 15:23:43,312 [INFO] Detection pass: 3 new coin(s) inserted
+2026-12-23 15:23:43,363 [INFO] Tracking pass: 7 snapshot(s) recorded for 7 active coin(s)
+2026-12-23 15:23:43,363 [INFO] === Run finished ===
