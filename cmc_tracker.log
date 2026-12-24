@@ -6602,3 +6602,8 @@
 2026-12-24 01:01:41,785 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-24 01:01:41,914 [INFO] Tracking pass: 6 snapshot(s) recorded for 6 active coin(s)
 2026-12-24 01:01:41,914 [INFO] === Run finished ===
+2026-12-24 07:22:24,562 [INFO] === Run started 2026-12-24T07:22:24.562924+00:00 ===
+2026-12-24 07:22:24,729 [INFO] Fetched 200 listings sorted by date_added
+2026-12-24 07:22:24,730 [INFO] Detection pass: 0 new coin(s) inserted
+2026-12-24 07:22:25,201 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
+2026-12-24 07:22:25,201 [INFO] === Run finished ===
