@@ -6614,3 +6614,9 @@
 2026-12-24 14:58:35,750 [INFO] Detection pass: 2 new coin(s) inserted
 2026-12-24 14:58:35,830 [INFO] Tracking pass: 7 snapshot(s) recorded for 7 active coin(s)
 2026-12-24 14:58:35,830 [INFO] === Run finished ===
+2026-12-24 20:29:03,161 [INFO] === Run started 2026-12-24T20:29:03.161717+00:00 ===
+2026-12-24 20:29:03,439 [INFO] Fetched 200 listings sorted by date_added
+2026-12-24 20:29:03,440 [INFO] NEW LISTING: DYPE (dype.global) (DYPE) - $0.10009546, mcap $n/a, platform Ethereum, contract 0x0059188d454c858d069de5053fd4ca0dddd4a836, added 2026-12-24T16:09:04.000Z (4.3h ago)
+2026-12-24 20:29:03,442 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-24 20:29:03,556 [INFO] Tracking pass: 8 snapshot(s) recorded for 8 active coin(s)
+2026-12-24 20:29:03,556 [INFO] === Run finished ===
