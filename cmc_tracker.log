@@ -6705,3 +6705,9 @@
 2026-12-28 09:43:36,636 [INFO] Detection pass: 5 new coin(s) inserted
 2026-12-28 09:43:36,770 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
 2026-12-28 09:43:36,770 [INFO] === Run finished ===
+2026-12-28 20:20:12,276 [INFO] === Run started 2026-12-28T20:20:12.275946+00:00 ===
+2026-12-28 20:20:12,483 [INFO] Fetched 200 listings sorted by date_added
+2026-12-28 20:20:12,484 [INFO] NEW LISTING: Happy New Year (NEWYEAR) - $5.2479824e-09, mcap $n/a, platform Ethereum, contract 0xAC641d68DA924bF5E605153c12d2D5053e967250, added 2026-12-28T11:11:29.000Z (9.1h ago)
+2026-12-28 20:20:12,486 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-28 20:20:12,549 [INFO] Tracking pass: 6 snapshot(s) recorded for 6 active coin(s)
+2026-12-28 20:20:12,549 [INFO] === Run finished ===
