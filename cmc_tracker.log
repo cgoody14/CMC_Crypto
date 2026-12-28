@@ -6695,3 +6695,13 @@
 2026-12-28 02:06:23,685 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-28 02:06:23,685 [INFO] No coins currently inside their 48h tracking window
 2026-12-28 02:06:23,685 [INFO] === Run finished ===
+2026-12-28 09:43:36,333 [INFO] === Run started 2026-12-28T09:43:36.333802+00:00 ===
+2026-12-28 09:43:36,631 [INFO] Fetched 200 listings sorted by date_added
+2026-12-28 09:43:36,632 [INFO] NEW LISTING: Ramp (Derivatives) (RAMP) - $112.13519, mcap $n/a, platform own chain, contract n/a, added 2026-12-28T09:14:06.000Z (0.5h ago)
+2026-12-28 09:43:36,632 [INFO] NEW LISTING: iShares Nasdaq 100 Tokenized ETF (Coinbase) (IQQc) - $22.744588, mcap $312,186, platform Base, contract 0xB20000000000000000000054E32549296d805CB2, added 2026-12-28T06:33:37.000Z (3.2h ago)
+2026-12-28 09:43:36,632 [INFO] NEW LISTING: 2027 MOON (2027MOON) - $1.0484371e-08, mcap $n/a, platform Ethereum, contract 0xB8a0Cd9d1F90f5877c10B70A8F3f988e4521FC63, added 2026-12-28T06:18:25.000Z (3.4h ago)
+2026-12-28 09:43:36,632 [INFO] NEW LISTING: Anduril (Derivatives) (ANDURIL) - $228.15472, mcap $n/a, platform own chain, contract n/a, added 2026-12-28T02:23:44.000Z (7.3h ago)
+2026-12-28 09:43:36,633 [INFO] NEW LISTING: Tron xStock (TRONX) - $1.8282809, mcap $n/a, platform Tron20, contract TDFnZj5g94HkY1xXDA38SkyDQciZaXCeAo, added 2026-12-28T02:07:18.000Z (7.6h ago)
+2026-12-28 09:43:36,636 [INFO] Detection pass: 5 new coin(s) inserted
+2026-12-28 09:43:36,770 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
+2026-12-28 09:43:36,770 [INFO] === Run finished ===
