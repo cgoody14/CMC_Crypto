@@ -6716,3 +6716,9 @@
 2026-12-29 03:06:13,500 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-29 03:06:13,612 [INFO] Tracking pass: 6 snapshot(s) recorded for 6 active coin(s)
 2026-12-29 03:06:13,612 [INFO] === Run finished ===
+2026-12-29 10:50:28,970 [INFO] === Run started 2026-12-29T10:50:28.970670+00:00 ===
+2026-12-29 10:50:29,145 [INFO] Fetched 200 listings sorted by date_added
+2026-12-29 10:50:29,146 [INFO] NEW LISTING: Kalshi (Derivatives) (KALSHI) - $38.05625, mcap $n/a, platform own chain, contract n/a, added 2026-12-29T09:48:00.000Z (1.0h ago)
+2026-12-29 10:50:29,148 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-29 10:50:29,337 [INFO] Tracking pass: 7 snapshot(s) recorded for 7 active coin(s)
+2026-12-29 10:50:29,337 [INFO] === Run finished ===
