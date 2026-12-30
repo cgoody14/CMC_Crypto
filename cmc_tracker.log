@@ -6739,3 +6739,10 @@
 2026-12-30 04:23:52,662 [INFO] Detection pass: 1 new coin(s) inserted
 2026-12-30 04:23:52,964 [INFO] Tracking pass: 7 snapshot(s) recorded for 7 active coin(s)
 2026-12-30 04:23:52,964 [INFO] === Run finished ===
+2026-12-30 12:04:56,944 [INFO] === Run started 2026-12-30T12:04:56.944364+00:00 ===
+2026-12-30 12:04:57,155 [INFO] Fetched 200 listings sorted by date_added
+2026-12-30 12:04:57,157 [INFO] NEW LISTING: Solana Classic (SOLC) - $0.0012506864, mcap $n/a, platform Solana, contract 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC, added 2026-12-30T07:47:57.000Z (4.3h ago)
+2026-12-30 12:04:57,157 [INFO] NEW LISTING: Revolut Group Holdings Ltd (Derivatives) (REVOLUT) - $217.57935, mcap $n/a, platform own chain, contract n/a, added 2026-12-30T07:16:27.000Z (4.8h ago)
+2026-12-30 12:04:57,159 [INFO] Detection pass: 2 new coin(s) inserted
+2026-12-30 12:04:57,259 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
+2026-12-30 12:04:57,260 [INFO] === Run finished ===
