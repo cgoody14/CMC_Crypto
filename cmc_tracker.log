@@ -6733,3 +6733,9 @@
 2026-12-29 23:50:09,111 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-29 23:50:09,651 [INFO] Tracking pass: 8 snapshot(s) recorded for 8 active coin(s)
 2026-12-29 23:50:09,652 [INFO] === Run finished ===
+2026-12-30 04:23:52,211 [INFO] === Run started 2026-12-30T04:23:52.211060+00:00 ===
+2026-12-30 04:23:52,659 [INFO] Fetched 200 listings sorted by date_added
+2026-12-30 04:23:52,660 [INFO] NEW LISTING: 2027 (2027) - $4.5309563e-09, mcap $n/a, platform Solana, contract HGAiXdJSFMXPkg3LTy5qNZJZraumbFjYphqWMrnHYgqX, added 2026-12-29T13:56:21.000Z (14.5h ago)
+2026-12-30 04:23:52,662 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-30 04:23:52,964 [INFO] Tracking pass: 7 snapshot(s) recorded for 7 active coin(s)
+2026-12-30 04:23:52,964 [INFO] === Run finished ===
