@@ -6746,3 +6746,9 @@
 2026-12-30 12:04:57,159 [INFO] Detection pass: 2 new coin(s) inserted
 2026-12-30 12:04:57,259 [INFO] Tracking pass: 5 snapshot(s) recorded for 5 active coin(s)
 2026-12-30 12:04:57,260 [INFO] === Run finished ===
+2026-12-30 19:27:21,565 [INFO] === Run started 2026-12-30T19:27:21.565596+00:00 ===
+2026-12-30 19:27:21,868 [INFO] Fetched 200 listings sorted by date_added
+2026-12-30 19:27:21,869 [INFO] NEW LISTING: 2027 (2027usa.shop) (2027) - $4.2290874e-08, mcap $n/a, platform Ethereum, contract 0xA23f8fB50cbCA36a66E7DDffCaC28B69cC049A31, added 2026-12-30T07:43:57.000Z (11.7h ago)
+2026-12-30 19:27:21,871 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-30 19:27:22,018 [INFO] Tracking pass: 6 snapshot(s) recorded for 6 active coin(s)
+2026-12-30 19:27:22,018 [INFO] === Run finished ===
