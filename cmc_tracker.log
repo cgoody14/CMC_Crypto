@@ -6762,3 +6762,9 @@
 2026-12-31 07:20:41,821 [INFO] Detection pass: 0 new coin(s) inserted
 2026-12-31 07:20:41,920 [INFO] Tracking pass: 6 snapshot(s) recorded for 6 active coin(s)
 2026-12-31 07:20:41,920 [INFO] === Run finished ===
+2026-12-31 15:32:57,136 [INFO] === Run started 2026-12-31T15:32:57.136500+00:00 ===
+2026-12-31 15:32:57,476 [INFO] Fetched 200 listings sorted by date_added
+2026-12-31 15:32:57,477 [INFO] NEW LISTING: 善绵绵 (善绵绵) - $0.0048321477, mcap $n/a, platform BNB Smart Chain (BEP20), contract 0x5384D176485abf7bFA98C97092771c6DB24E7777, added 2026-12-31T08:03:42.000Z (7.5h ago)
+2026-12-31 15:32:57,480 [INFO] Detection pass: 1 new coin(s) inserted
+2026-12-31 15:32:57,576 [INFO] Tracking pass: 4 snapshot(s) recorded for 4 active coin(s)
+2026-12-31 15:32:57,576 [INFO] === Run finished ===
